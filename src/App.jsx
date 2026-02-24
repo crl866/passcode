@@ -61,7 +61,7 @@ function App() {
   };
 
   const handleSubj = () => {
-    setDisplay("CPEITEL3");
+    setDisplay("C-PEITEL3");
   };
 
   const buttons = [
